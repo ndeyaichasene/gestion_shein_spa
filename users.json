@@ -1,0 +1,55 @@
+{
+  "utilisateurs": [
+    {
+      "nom": "aicha",
+      "email": "admin@trendywear.com",
+      "motDePasse": "admin",
+      "id": "Fe6dAzMGqI8",
+      "role": "admin"
+    },
+    {
+      "nom": "doubi",
+      "email": "bidou@gmail.com",
+      "motDePasse": "bidou",
+      "role": "user",
+      "id": "IKKXHkq4zKM"
+    },
+    {
+      "nom": "mariama",
+      "email": "maria@gmail.com",
+      "motDePasse": "maria",
+      "role": "user",
+      "id": "FJfcepsWB2c"
+    },
+    {
+      "nom": "mariama",
+      "adresse": "yeumbeul",
+      "email": "mari@gmail.com",
+      "motDePasse": "tre",
+      "role": "user",
+      "id": "KkQd6jhG9N8"
+    },
+    {
+      "nom": "chacha",
+      "email": "cha@gmail.com",
+      "motDePasse": "chacha",
+      "role": "user",
+      "id": "5bY1l0-QnTU"
+    },
+    {
+      "nom": "ada",
+      "email": "ada@gmail.com",
+      "motDePasse": "ada",
+      "role": "user",
+      "id": "QDOkgSghBVg"
+    },
+    {
+      "nom": "kiki",
+      "email": "kiki@gmail.com",
+      "motDePasse": "kiki",
+      "role": "user",
+      "id": "ALmHUC9ipGk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

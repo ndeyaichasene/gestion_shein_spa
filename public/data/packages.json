@@ -1,0 +1,10 @@
+{
+  "name": "sonou",
+  "version": "1.0.0",
+  "description": "Exemple de SPA en JS natif",
+  "main": "script.js",
+  "scripts": {
+    "start": "npx serve"
+  },
+  "dependencies": {}
+}
